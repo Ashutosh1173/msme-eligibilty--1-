@@ -1,0 +1,47 @@
+[
+  { "scheme_id": "1", "condition_key": "age", "operator": ">=", "value": 18 },
+  { "scheme_id": "1", "condition_key": "business_status", "operator": "==", "value": "new" },
+  { "scheme_id": "1", "condition_key": "education_level", "operator": ">=", "value": 1 },
+  
+  { "scheme_id": "2", "condition_key": "business_status", "operator": "==", "value": "existing" },
+  { "scheme_id": "2", "condition_key": "previous_loan", "operator": "==", "value": "true" },
+  
+  { "scheme_id": "3", "condition_key": "udyam_registered", "operator": "==", "value": "true" },
+  { "scheme_id": "3", "condition_key": "enterprise_type", "operator": "in", "value": "micro|small" },
+  
+  { "scheme_id": "5", "condition_key": "sector", "operator": "in", "value": "khadi|coir|handicraft|textile|agri" },
+  { "scheme_id": "5", "condition_key": "business_status", "operator": "==", "value": "existing" },
+  
+  { "scheme_id": "6", "condition_key": "age", "operator": ">=", "value": 18 },
+  
+  { "scheme_id": "8", "condition_key": "sector", "operator": "==", "value": "coir" },
+  
+  { "scheme_id": "9", "condition_key": "udyam_registered", "operator": "==", "value": "true" },
+  { "scheme_id": "9", "condition_key": "sector", "operator": "in", "value": "manufacturing|service" },
+  { "scheme_id": "9", "condition_key": "business_status", "operator": "==", "value": "existing" },
+  
+  { "scheme_id": "10", "condition_key": "udyam_registered", "operator": "==", "value": "true" },
+  { "scheme_id": "10", "condition_key": "business_status", "operator": "==", "value": "existing" },
+  { "scheme_id": "10", "condition_key": "export_interest", "operator": "==", "value": "true" },
+  
+  { "scheme_id": "11", "condition_key": "social_category", "operator": "in", "value": "SC|ST" },
+  { "scheme_id": "11", "condition_key": "udyam_registered", "operator": "==", "value": "true" },
+  
+  { "scheme_id": "13", "condition_key": "sector", "operator": "==", "value": "khadi" },
+  
+  { "scheme_id": "14", "condition_key": "region", "operator": "==", "value": "ner" },
+  
+  { "scheme_id": "15", "condition_key": "is_artisan", "operator": "==", "value": "true" },
+  { "scheme_id": "15", "condition_key": "age", "operator": ">=", "value": 18 },
+  
+  { "scheme_id": "17", "condition_key": "udyam_registered", "operator": "==", "value": "true" },
+  { "scheme_id": "17", "condition_key": "sector", "operator": "==", "value": "manufacturing" },
+  
+  { "scheme_id": "18", "condition_key": "udyam_registered", "operator": "==", "value": "true" },
+  { "scheme_id": "18", "condition_key": "innovation_interest", "operator": "==", "value": "true" },
+  
+  { "scheme_id": "19", "condition_key": "udyam_registered", "operator": "==", "value": "true" },
+  { "scheme_id": "19", "condition_key": "sector", "operator": "==", "value": "manufacturing" },
+  
+  { "scheme_id": "21", "condition_key": "udyam_registered", "operator": "==", "value": "true" }
+]

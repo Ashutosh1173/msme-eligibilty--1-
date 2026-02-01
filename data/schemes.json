@@ -1,0 +1,18 @@
+[
+  { "scheme_id": "1", "scheme_name": "Prime Minister's Employment Generation Programme (PMEGP)", "description_group": "01_pmegp" },
+  { "scheme_id": "2", "scheme_name": "PMEGP (2nd Loan for Up-gradation)", "description_group": "01_pmegp" },
+  { "scheme_id": "3", "scheme_name": "Credit Guarantee Scheme (CGTMSE)", "description_group": "02_cgtmse" },
+  { "scheme_id": "5", "scheme_name": "SFURTI (Traditional Industries)", "description_group": "04_sfurti" },
+  { "scheme_id": "6", "scheme_name": "Entrepreneurship Skill Development Programme (ESDP)", "description_group": "05_esdp" },
+  { "scheme_id": "8", "scheme_name": "Coir Vikas Yojana", "description_group": "07_coir" },
+  { "scheme_id": "9", "scheme_name": "Procurement and Marketing Support (PMS) Scheme", "description_group": "08_pms" },
+  { "scheme_id": "10", "scheme_name": "International Cooperation (IC) Scheme", "description_group": "09_ic" },
+  { "scheme_id": "11", "scheme_name": "National SC-ST Hub Scheme", "description_group": "10_scst_hub" },
+  { "scheme_id": "13", "scheme_name": "Khadi Gramodyog Vikas Yojana (KGVY)", "description_group": "12_kgvy" },
+  { "scheme_id": "14", "scheme_name": "Promotion of MSMEs in NER and Sikkim", "description_group": "13_ner" },
+  { "scheme_id": "15", "scheme_name": "PM Vishwakarma", "description_group": "14_vishwakarma" },
+  { "scheme_id": "17", "scheme_name": "MSME Sustainable (ZED) Certification", "description_group": "16_zed" },
+  { "scheme_id": "18", "scheme_name": "MSME Innovative (Incubation, IPR, Design)", "description_group": "16_innovative" },
+  { "scheme_id": "19", "scheme_name": "MSME Competitive (Lean) Scheme", "description_group": "16_lean" },
+  { "scheme_id": "21", "scheme_name": "RAMP (Raising and Accelerating MSME Performance)", "description_group": "18_ramp" }
+]

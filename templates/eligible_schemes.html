@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Eligible Schemes</title>
+    <style>
+        body { font-family: sans-serif; max-width: 800px; margin: 40px auto; padding: 20px; background: #eef2f5; }
+        .header { text-align: center; margin-bottom: 30px; }
+        .scheme-card { background: white; padding: 20px; margin-bottom: 15px; border-left: 5px solid #28a745; border-radius: 4px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+        .scheme-title { font-size: 18px; font-weight: bold; color: #333; }
+        .scheme-desc { color: #666; margin: 10px 0; }
+        .btn { display: inline-block; padding: 8px 15px; background: #007bff; color: white; text-decoration: none; border-radius: 4px; font-size: 14px; }
+        .btn:hover { background: #0056b3; }
+        .back-link { display: block; text-align: center; margin-top: 20px; color: #555; text-decoration: none; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>🎉 You are eligible for {{ schemes|length }} schemes</h1>
+        <p>Based on your profile, here are the best government schemes for you.</p>
+    </div>
+
+    {% for scheme in schemes %}
+    <div class="scheme-card">
+        <div class="scheme-title">{{ scheme.scheme_name }}</div>
+        <div class="scheme-desc">
+            Click below to verify full eligibility criteria and benefits.
+        </div>
+        <a href="/scheme/{{ scheme.scheme_id }}" class="btn">View Details</a>
+    </div>
+    {% endfor %}
+
+    {% if schemes|length == 0 %}
+    <div style="text-align: center; padding: 40px;">
+        <h3>No specific schemes found based on these filters.</h3>
+        <p>Try changing "Sector" or "Business Status".</p>
+    </div>
+    {% endif %}
+
+    <a href="/" class="back-link">← Check Again</a>
+
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MSME Scheme Finder</title>
+    <style>
+        body { font-family: sans-serif; max-width: 600px; margin: 40px auto; padding: 20px; background: #f4f4f9; }
+        h1 { text-align: center; color: #333; }
+        .form-group { margin-bottom: 15px; background: white; padding: 15px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        label { display: block; margin-bottom: 5px; font-weight: bold; }
+        select, input { width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 4px; box-sizing: border-box; }
+        button { width: 100%; padding: 12px; background: #007bff; color: white; border: none; border-radius: 4px; font-size: 16px; cursor: pointer; }
+        button:hover { background: #0056b3; }
+    </style>
+</head>
+<body>
+
+    <h1>Find Your MSME Scheme</h1>
+    
+    <form action="/check-eligibility" method="post">
+        
+        <div class="form-group">
+            <label>Age of Applicant:</label>
+            <input type="number" name="age" placeholder="e.g. 28" required>
+        </div>
+
+        <div class="form-group">
+            <label>Social Category:</label>
+            <select name="category">
+                <option value="General">General</option>
+                <option value="OBC">OBC</option>
+                <option value="SC">Scheduled Caste (SC)</option>
+                <option value="ST">Scheduled Tribe (ST)</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Current Status:</label>
+            <select name="business_status">
+                <option value="new">I want to start a New Business (New Project)</option>
+                <option value="existing">I have an Existing Business</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Applicant Type:</label>
+            <select name="applicant_type">
+                <option value="individual">Individual / Sole Proprietor</option>
+                <option value="msme">Registered MSME (Udyam)</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Industry Sector:</label>
+            <select name="sector">
+                <option value="manufacturing">Manufacturing</option>
+                <option value="service">Service / Business / Trading</option>
+                <option value="khadi">Khadi (Spinning/Weaving)</option>
+                <option value="coir">Coir Industry</option>
+                <option value="agri">Agro / Food Processing</option>
+                <option value="handicraft">Handicrafts / Traditional Art</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Location:</label>
+            <select name="location">
+                <option value="urban">Urban Area</option>
+                <option value="rural">Rural Area</option>
+                <option value="ner">North Eastern Region (NER)</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Educational Qualification:</label>
+            <select name="education">
+                <option value="below_8">Below 8th Pass</option>
+                <option value="8_pass">8th Pass</option>
+                <option value="10_pass">10th Pass</option>
+                <option value="graduate">Graduate or Above</option>
+            </select>
+        </div>
+
+        <button type="submit">Check Eligibility</button>
+    </form>
+
+</body>
+</html>
